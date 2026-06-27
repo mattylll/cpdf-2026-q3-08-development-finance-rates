@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cpdf-2026-q3-08-development-finance-rates/sitemap.xml
